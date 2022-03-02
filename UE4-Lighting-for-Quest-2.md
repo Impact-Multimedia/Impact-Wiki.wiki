@@ -1,0 +1,1 @@
+Lighting for the Oculus Quest 2 can be a challenge simply because the Quest 2 has hard limits on it's hardware capabilities and that some features cannot be enabled when packaging to the the Quest 2 as an APK file.
