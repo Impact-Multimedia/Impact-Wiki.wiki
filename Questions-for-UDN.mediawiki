@@ -1,0 +1,11 @@
+This page is where we store questions we would like to pose for response from Epic Games on the UDN
+
+__TOC__
+
+= Light Scenarios for PC and VR Builds =
+
+We want to pose the question about doing two different light builds in the same level.
+
+At the moment we are forced to duplicate all the sub-levels so that we can adjust the lightmap resolutions in order to get light builds at differing resolutions.
+
+The reason we do this is because we build our interactive projects for both PC first person and VR on the Oculus Quest 2. Our standards for the lighting on the PC is higher and usually requires higher lightmap resolutions to accommodate this, whereas we must reduce the lightmap resolution in order to get the build data low enough so that the Oculus Quest will open the level. Otherwise if we use our PC lightmap resolution settings the Quest 2 just crashes on load due to not having enough memory.
